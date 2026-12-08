@@ -1,0 +1,50 @@
+/* El contenedor centra el contenido y deja margen junto a los bordes. */
+.contenedor {
+  --margen-contenedor: 1.25rem;
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: var(--margen-contenedor);
+}
+
+/* Cada fila tiene 12 columnas. Las tarjetas ocupan toda la fila en celular. */
+.fila {
+  --separacion-x: 1.5rem;
+  --separacion-y: 0rem;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  margin-inline: calc(var(--separacion-x) / -2);
+  margin-top: calc(-1 * var(--separacion-y));
+}
+
+.fila > * {
+  grid-column: 1 / -1;
+  min-width: 0;
+  margin-top: var(--separacion-y);
+  padding-inline: calc(var(--separacion-x) / 2);
+}
+
+.separacion-pequena { --separacion-x: 1rem; --separacion-y: 1rem; }
+.separacion-media { --separacion-x: 1.5rem; --separacion-y: 1.5rem; }
+.separacion-grande { --separacion-x: 3rem; --separacion-y: 3rem; }
+.alinear-centro { align-items: center; }
+.alinear-inicio { align-items: start; }
+
+@media (min-width: 576px) {
+  .contenedor { max-width: 540px; }
+}
+@media (min-width: 768px) {
+  .contenedor { max-width: 720px; }
+  .tercio-desde-tableta { grid-column: span 4; }
+}
+@media (min-width: 992px) {
+  .contenedor { max-width: 960px; }
+  .cinco-columnas-en-escritorio { grid-column: span 5; }
+  .mitad-en-escritorio { grid-column: span 6; }
+  .siete-columnas-en-escritorio { grid-column: span 7; }
+}
+@media (min-width: 1200px) {
+  .contenedor { max-width: 1140px; }
+}
+@media (min-width: 1400px) {
+  .contenedor { max-width: 1320px; }
+}

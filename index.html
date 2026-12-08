@@ -6,13 +6,13 @@
   <meta name="description" content="Portafolio y blog de Bladimir Soria, estudiante de Ingeniería de Sistemas con interés en desarrollo web y ciberseguridad.">
   <title>Bladimir Soria</title>
   <link rel="icon" href="img/logo-bs.png" type="image/png">
-  <link rel="stylesheet" href="css/bootstrap-grid.css">
+  <link rel="stylesheet" href="css/cuadricula.css">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body id="inicio">
   <a class="salto" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
-    <nav class="container navegacion" aria-label="Principal">
+    <nav class="contenedor navegacion" aria-label="Principal">
       <a class="marca" href="#inicio"><img class="marca-logo" src="img/logo-bs.png" width="44" height="44" alt=""> Bladimir Soria</a>
       <ul class="navegacion-escritorio">
         <li><a href="#sobre-mi">Sobre mí</a></li>
@@ -36,9 +36,9 @@
 
   <main id="contenido">
     <section class="portada" aria-labelledby="nombre">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6">
+      <div class="contenedor">
+        <div class="fila alinear-centro separacion-grande">
+          <div class="mitad-en-escritorio">
             <p class="etiqueta">Estudiante de Ingeniería de Sistemas</p>
             <h1 id="nombre">Bladimir Soria</h1>
             <p class="introduccion">Me interesan el desarrollo web y la ciberseguridad. Aquí comparto mi trabajo y lo que voy aprendiendo en Ingeniería de Sistemas.</p>
@@ -47,7 +47,7 @@
               <a class="boton boton-secundario" href="https://github.com/Bladi-Yeager">Mi GitHub</a>
             </div>
           </div>
-          <div class="col-lg-6">
+          <div class="mitad-en-escritorio">
             <div class="portada-marca">
               <img src="img/logo-bs.png" width="1254" height="1254" alt="">
             </div>
@@ -57,9 +57,9 @@
     </section>
 
     <section class="seccion seccion-sobre" id="sobre-mi" aria-labelledby="titulo-sobre">
-      <div class="container">
-        <div class="row g-4 align-items-start">
-          <div class="col-lg-6">
+      <div class="contenedor">
+        <div class="fila separacion-media alinear-inicio">
+          <div class="mitad-en-escritorio">
             <div class="encabezado-seccion">
               <h2 id="titulo-sobre">Sobre mí</h2>
               <p>Estudio Ingeniería de Sistemas. El desarrollo web y la ciberseguridad son las dos áreas que más me interesan por ahora.</p>
@@ -68,7 +68,7 @@
               <li>Desarrollo web</li><li>Ciberseguridad</li>
             </ul>
           </div>
-          <div class="col-lg-6">
+          <div class="mitad-en-escritorio">
             <div class="trayectoria">
               <h3>Mi trayectoria</h3>
               <dl>
@@ -84,14 +84,14 @@
     </section>
 
     <section class="seccion" id="proyecto" aria-labelledby="titulo-proyecto">
-      <div class="container">
+      <div class="contenedor">
         <div class="encabezado-seccion">
           <p class="etiqueta">Proyecto</p>
           <h2 id="titulo-proyecto">Registro de autos y turnos</h2>
           <p>Un sistema para organizar los turnos de la Parada Cochabamba y consultar la fila de vehículos desde el navegador.</p>
         </div>
-        <div class="row g-4 align-items-start">
-          <div class="col-lg-5">
+        <div class="fila separacion-media alinear-inicio">
+          <div class="cinco-columnas-en-escritorio">
             <div class="descripcion-proyecto">
               <h3>Cómo funciona</h3>
               <dl>
@@ -105,7 +105,7 @@
               </ul>
             </div>
           </div>
-          <div class="col-lg-7 galeria-proyecto">
+          <div class="siete-columnas-en-escritorio galeria-proyecto">
             <figure class="captura">
               <a href="img/lista-de-turnos.png" aria-label="Ampliar la captura de la lista de turnos">
                 <img src="img/lista-de-turnos.png" width="1100" height="360" alt="Lista pública del sistema de turnos, con conductores y placas de ejemplo" loading="lazy">
@@ -124,27 +124,27 @@
     </section>
 
     <section class="seccion seccion-habilidades" id="habilidades" aria-labelledby="titulo-habilidades">
-      <div class="container">
+      <div class="contenedor">
         <div class="encabezado-seccion">
           <h2 id="titulo-habilidades">Habilidades y herramientas</h2>
           <p>Las herramientas que uso en este portafolio y en el registro de autos.</p>
         </div>
-        <div class="row g-3">
-          <div class="col-md-4">
+        <div class="fila separacion-pequena">
+          <div class="tercio-desde-tableta">
             <article class="herramienta">
               <span class="icono-habilidad" aria-hidden="true">&lt;/&gt;</span>
               <h3>HTML</h3>
               <p>Estructura de las secciones, enlaces y entradas del blog.</p>
             </article>
           </div>
-          <div class="col-md-4">
+          <div class="tercio-desde-tableta">
             <article class="herramienta">
               <span class="icono-habilidad" aria-hidden="true">#</span>
               <h3>CSS y Bootstrap</h3>
               <p>Diseño, colores y distribución que se adapta al tamaño de la pantalla.</p>
             </article>
           </div>
-          <div class="col-md-4">
+          <div class="tercio-desde-tableta">
             <article class="herramienta">
               <span class="icono-habilidad" aria-hidden="true">{ }</span>
               <h3>Python, FastAPI y SQLite</h3>
@@ -156,7 +156,7 @@
     </section>
 
     <section class="seccion seccion-blog" id="blog" aria-labelledby="titulo-blog">
-      <div class="container">
+      <div class="contenedor">
         <div class="encabezado-seccion">
           <p class="etiqueta">Blog</p>
           <h2 id="titulo-blog">Notas del proyecto</h2>
@@ -189,7 +189,7 @@
     </section>
 
     <section class="seccion seccion-contacto" id="contacto" aria-labelledby="titulo-contacto">
-      <div class="container contacto-contenido">
+      <div class="contenedor contacto-contenido">
         <div>
           <h2 id="titulo-contacto">Hablemos</h2>
           <p>Si quieres ponerte en contacto conmigo, escríbeme por WhatsApp.</p>
@@ -203,7 +203,7 @@
   </main>
 
   <footer class="pie">
-    <div class="container pie-contenido"><span>Bladimir Soria</span><a href="#inicio">Volver al inicio</a></div>
+    <div class="contenedor pie-contenido"><span>Bladimir Soria</span><a href="#inicio">Volver al inicio</a></div>
   </footer>
 </body>
 </html>
